@@ -13,7 +13,7 @@
 
 ## サイトとの対応関係
 
-`chirimen.org` の apex（`www.chirimen.org` 含む）は `chirimen-oh.github.io` から配信されています。
+`www.chirimen.org` は `chirimen-oh.github.io`（GitHub Pages）から配信されています。`chirimen.org`（apex）は Cloudflare Pages から配信されています。
 
 このリポジトリ（`chirimen-oh/chirimen.org`）は **`chirimen.org`** にデプロイされています。
 
