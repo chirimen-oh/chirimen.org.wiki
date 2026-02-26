@@ -1,6 +1,3 @@
-## Raspberry Pi 3/4 のサイトイメージ
-
-
 ### URL: https://chirimen.org/raspi/
 リポジトリ: chirimen.org/raspi/
 
