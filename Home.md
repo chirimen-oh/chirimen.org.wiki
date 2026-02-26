@@ -42,3 +42,4 @@
 - [Raspberry Pi 3 or 4 用サイト](https://github.com/chirimen-oh/chirimen.org/wiki/Raspberry-Pi-3-or-4-%E7%94%A8%E3%82%B5%E3%82%A4%E3%83%88)
 - [microbit 用サイト](https://github.com/chirimen-oh/chirimen.org/wiki/microbit-%E7%94%A8%E3%82%B5%E3%82%A4%E3%83%88)
 - [ty51822r3 用サイト](https://github.com/chirimen-oh/chirimen.org/wiki/ty51822r3-%E7%94%A8%E3%82%B5%E3%82%A4%E3%83%88)
+- [重複しているデバイス別サイト一覧](https://github.com/chirimen-oh/chirimen.org/wiki/%E9%87%8D%E8%A4%87%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E5%88%A5%E3%82%B5%E3%82%A4%E3%83%88%E4%B8%80%E8%A6%A7)
