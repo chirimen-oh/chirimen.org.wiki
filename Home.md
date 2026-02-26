@@ -9,49 +9,34 @@
 
 ---
 
-## 提供している主なURL一覧（tutorial.chirimen.org）
+## サイトとの対応関係
 
-| カテゴリ | URL | 内容 |
-|---------|-----|------|
-| **トップ** | https://tutorial.chirimen.org/ | トップページ |
-| **共通ページ** | https://tutorial.chirimen.org/about | CHIRIMEN について |
-| | https://tutorial.chirimen.org/partslist | 対応デバイスリスト |
-| | https://tutorial.chirimen.org/reference | 資料集 |
-| | https://tutorial.chirimen.org/feedback | フィードバック |
-| | https://tutorial.chirimen.org/code-of-conduct | 行動規範 |
-| **ボード別チュートリアル** | https://tutorial.chirimen.org/raspi/ | Raspberry Pi (Model B) 用 |
-| | https://tutorial.chirimen.org/pizero/ | Raspberry Pi Zero 用 |
-| | https://tutorial.chirimen.org/microbit/ | micro:bit 用 |
-| | https://tutorial.chirimen.org/ty51822r3/ | TY51822r3 用 |
-| **その他** | https://tutorial.chirimen.org/js/ | JavaScript 初学者向け資料 |
-| | https://tutorial.chirimen.org/chirimenGeneric/ | CHIRIMEN 汎用情報 |
-| **多言語** | https://tutorial.chirimen.org/en/ | 英語版（Polyglot） |
+`chirimen.org` の apex（`www.chirimen.org` 含む）は `chirimen-oh.github.io` から配信されています。
 
+このリポジトリ（`chirimen-oh/chirimen.org`）は **`tutorial.chirimen.org`** にデプロイされています。
 
----
+### サブディレクトリ
 
-### ディレクトリ構成の補足
+下記リストにある次のサブディレクトリとは別リポジトリです
 
-```
-chirimen.org/
-├── readme.md          → /
-├── about.md           → /about
-├── partslist.md       → /partslist
-├── reference.md       → /reference
-├── feedback.md        → /feedback
-├── code-of-conduct.md → /code-of-conduct
-├── raspi/             → /raspi/
-│   └── readme.md      （エントリーポイント）
-├── pizero/            → /pizero/（mdbook ビルド → _pages/pizero/）
-│   ├── book.toml
-│   └── src/
-├── microbit/          → /microbit/
-│   └── readme.md      （エントリーポイント）
-├── ty51822r3/         → /ty51822r3/
-│   └── readme.md      （エントリーポイント）
-├── js/                → /js/
-├── chirimenGeneric/   → /chirimenGeneric/
-│   └── readme.md      （permalink: /chirimenGeneric/）
-└── _pages/            （mdbook のビルド出力、_redirects で参照）
-    └── pizero/
-```
+- `/chirimen/` → chirimen
+- `/chirimen-micro-bit/` → chirimen-micro-bit
+- `/chirimen-TY51822r3/` → chirimen-TY51822r3
+- `/chirimen-drivers/` → chirimen-drivers
+- `/node-web-gpio/` → node-web-gpio
+- `/node-web-i2c/` → node-web-i2c
+- `/PiZeroWebSerialConsole/` → PiZeroWebSerialConsole
+- `/remote-connection/` → remote-connection
+- `/technical-book8/` → technical-book8
+- `/webGPIO-etc-on-microbit-via-webBluetooth/` → webGPIO-etc-on-microbit-via-webBluetooth
+
+### 各サイトの詳細リンク
+
+- [旧トップページ](github.com/chirimen-oh/chirimen.org/wiki/旧トップページ)
+- [コミュニティで公開しているサイト](https://github.com/chirimen-oh/chirimen.org/wiki/%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%81%A7%E5%85%AC%E9%96%8B%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%82%B5%E3%82%A4%E3%83%88)
+- [Node ライブラリ(GPIO and I2C)用サイト](https://github.com/chirimen-oh/chirimen.org/wiki/Node-%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA(GPIO-and-I2C)%E7%94%A8%E3%82%B5%E3%82%A4%E3%83%88)
+- [Raspberry Pi Zero 用サイト](https://github.com/chirimen-oh/chirimen.org/wiki/Raspberry-Pi-Zero-%E7%94%A8%E3%82%B5%E3%82%A4%E3%83%88)
+- [パーツリスト用サイト](https://github.com/chirimen-oh/chirimen.org/wiki/%E3%83%91%E3%83%BC%E3%83%84%E3%83%AA%E3%82%B9%E3%83%88%E7%94%A8%E3%82%B5%E3%82%A4%E3%83%88)
+- [Raspberry Pi 3 or 4 用サイト](https://github.com/chirimen-oh/chirimen.org/wiki/Raspberry-Pi-3-or-4-%E7%94%A8%E3%82%B5%E3%82%A4%E3%83%88)
+- [microbit 用サイト](https://github.com/chirimen-oh/chirimen.org/wiki/microbit-%E7%94%A8%E3%82%B5%E3%82%A4%E3%83%88)
+- [ty51822r3 用サイト](https://github.com/chirimen-oh/chirimen.org/wiki/ty51822r3-%E7%94%A8%E3%82%B5%E3%82%A4%E3%83%88)
