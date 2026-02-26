@@ -5,7 +5,7 @@
 | URL | リポジトリ | 内容 |
 |-----|-----------|------|
 | **https://www.chirimen.org/** | `chirimen-oh/chirimen-oh.github.io` | 旧トップページ<br />apex ドメインのトップページ（チュートリアルへのリンク集等） |
-| **https://tutorial.chirimen.org/** | `chirimen-oh/chirimen.org`（このリポジトリ） | チュートリアルサイト本体 |
+| **https://chirimen.org/** | `chirimen-oh/chirimen.org`（このリポジトリ） | チュートリアルサイト本体 |
 
 ※ `www.chirimen.org` のソースコードは **このリポジトリには含まれていません**。編集する場合は `chirimen-oh/chirimen-oh.github.io` リポジトリを参照してください。
 
@@ -15,7 +15,7 @@
 
 `chirimen.org` の apex（`www.chirimen.org` 含む）は `chirimen-oh.github.io` から配信されています。
 
-このリポジトリ（`chirimen-oh/chirimen.org`）は **`tutorial.chirimen.org`** にデプロイされています。
+このリポジトリ（`chirimen-oh/chirimen.org`）は **`chirimen.org`** にデプロイされています。
 
 ### サブディレクトリ
 
